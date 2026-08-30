@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GlowAtHome - Beauty Salon at Your Doorstep</title>
+  <meta name="description" content="Professional salon services delivered to your home in Karachi. Book in 60 seconds." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ NAVBAR ============ -->
+  <header id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">GlowAtHome <span>✨</span></a>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#booking">Book Now</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="admin.html" target="_blank">Admin</a></li>
+          <li><a href="my booking.html">My Bookings</a></li>
+        </ul>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section id="home" class="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>Your Beauty, Delivered Home</h1>
+      <p>Professional salon services in Karachi. Book in 60 seconds.</p>
+      <div class="hero-buttons">
+        <a href="#booking" class="btn btn-primary">Book Now</a>
+        <a href="#services" class="btn btn-outline">Our Services</a>
+        <!-- BUTTON NAME CHANGED -->
+        <button id="bookBtnZ" class="btn btn-primary">Booking Form</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section id="services" class="services">
+    <h2>Our Premium Services</h2>
+    <div class="services-grid">
+      <div class="card">
+        <img src="./asset/facial image.jpeg" alt="Facial" loading="lazy" />
+        <div class="card-body">
+          <h3>Facial</h3>
+          <p class="price">Rs 2500</p>
+          <button class="btn btn-primary btn-book" data-service="Facial">Book Now</button>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1560869713-da1d4ac4bd5f?q=80&w=2070" alt="Haircut" loading="lazy" />
+        <div class="card-body">
+          <h3>Haircut</h3>
+          <p class="price">Rs 1500</p>
+          <button class="btn btn-primary btn-book" data-service="Haircut">Book Now</button>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1604654894610-df63bc85c97d?q=80&w=2070" alt="Manicure" loading="lazy" />
+        <div class="card-body">
+          <h3>Manicure</h3>
+          <p class="price">Rs 1200</p>
+          <button class="btn btn-primary btn-book" data-service="Manicure">Book Now</button>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1526045612212-10e36ad1b3c7?q=80&w=2070" alt="Bridal Makeup" loading="lazy" />
+        <div class="card-body">
+          <h3>Bridal Makeup</h3>
+          <p class="price">Rs 25000</p>
+          <button class="btn btn-primary btn-book" data-service="Bridal Makeup">Book Now</button>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?q=80&w=2070" alt="Waxing" loading="lazy" />
+        <div class="card-body">
+          <h3>Waxing</h3>
+          <p class="price">Rs 2000</p>
+          <button class="btn btn-primary btn-book" data-service="Waxing">Book Now</button>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?q=80&w=2070" alt="Massage" loading="lazy" />
+        <div class="card-body">
+          <h3>Massage</h3>
+          <p class="price">Rs 4000</p>
+          <button class="btn btn-primary btn-book" data-service="Massage">Book Now</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="about">
+    <div class="about-container">
+      <div class="about-image">
+        <img src="./asset/image_348f247b.png" alt="About GlowAtHome" loading="lazy" />
+      </div>
+      <div class="about-text">
+        <h2>About GlowAtHome</h2>
+        <p>GlowAtHome brings the full salon experience straight to your doorstep, anywhere in Karachi. No traffic, no waiting rooms — just professional beauty care in the comfort and privacy of your own home.</p>
+        <p>Every stylist and beautician on our team is certified, background-checked, and trained to deliver salon-quality results.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ BOOKING ============ -->
+  <section id="booking" class="booking">
+    <h2>Book Your Appointment</h2>
+    <form id="bookingForm" class="booking-form">
+      <div class="form-group"><label for="name">Full Name</label><input type="text" id="name" name="name" required /></div>
+      <div class="form-group"><label for="phone">Phone</label><input type="tel" id="phone" name="phone" required /></div>
+      <div class="form-group"><label for="email">Email</label><input type="email" id="email" name="email" required /></div>
+      <div class="form-group">
+        <label for="service">Service</label>
+        <select id="service" name="service" required>
+          <option value="" disabled selected>Select a service</option>
+          <option value="Facial">Facial - Rs 2500</option>
+          <option value="Haircut">Haircut - Rs 1500</option>
+          <option value="Manicure">Manicure - Rs 1200</option>
+          <option value="Bridal Makeup">Bridal Makeup - Rs 25000</option>
+          <option value="Waxing">Waxing - Rs 2000</option>
+          <option value="Massage">Massage - Rs 4000</option>
+        </select>
+      </div>
+      <div class="form-group"><label for="date">Date</label><input type="date" id="date" name="date" required /></div>
+      <div class="form-group"><label for="time">Time</label><input type="time" id="time" name="time" required /></div>
+      <div class="form-group form-group-full"><label for="address">Address</label><textarea id="address" name="address" rows="2" required></textarea></div>
+      <div class="form-group form-group-full"><label for="notes">Notes (optional)</label><textarea id="notes" name="notes" rows="2"></textarea></div>
+      <button type="submit" class="btn btn-primary btn-submit">Confirm Booking</button>
+    </form>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <div class="contact-container">
+      <div class="contact-info">
+        <p><i class="fa-solid fa-location-dot"></i> DHA Phase 6, Karachi, Pakistan</p>
+        <p><i class="fa-solid fa-phone"></i> +92 300 1234567</p>
+        <p><i class="fa-brands fa-instagram"></i> <a href="https://instagram.com" target="_blank">@glowathome.pk</a></p>
+      </div>
+      <div class="contact-map">
+        <iframe title="GlowAtHome location" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14494.0!2d67.0011!3d24.8607!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sKarachi!5e0!3m2!1sen!2s!4v1700000" width="100%" height="280" style="border:0;" allowfullscreen loading="lazy"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <p>&copy; 2026 GlowAtHome. All rights reserved.</p>
+    <div class="footer-socials">
+      <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+      <a href="https://wa.me/923001234567" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+    </div>
+  </footer>
+
+  <!-- ============ POPUP BOOKING FORM ============ -->
+  <div id="bookingPopup" class="popup">
+    <div class="popup-content">
+      <span class="closeBtn">&times;</span>
+      <h2>Quick Book Appointment ✨</h2>
+      <form id="bookingFormPopup">
+        <input type="text" id="namePopup" placeholder="Your Name" required>
+        <input type="tel" id="phonePopup" placeholder="Phone Number" required>
+        <input type="email" id="emailPopup" placeholder="Email" required>
+        <select id="servicePopup" required>
+          <option value="">Select Service</option>
+          <option value="Facial">Facial - Rs 2500</option>
+          <option value="Haircut">Haircut - Rs 1500</option>
+          <option value="Manicure">Manicure - Rs 1200</option>
+          <option value="Bridal Makeup">Bridal Makeup - Rs 25000</option>
+          <option value="Waxing">Waxing - Rs 2000</option>
+          <option value="Massage">Massage - Rs 4000</option>
+        </select>
+        <input type="date" id="datePopup" required>
+        <input type="time" id="timePopup" required>
+        <textarea id="addressPopup" placeholder="Your Address" required></textarea>
+        <button type="submit">Confirm Booking</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ============ FIREBASE + JS ============ -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-app.js";
+    import { getFirestore, collection, addDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js";
+
+    const firebaseConfig = {
+      apiKey: "PASTE_YOUR_API_KEY_HERE",
+      authDomain: "PASTE_YOUR_AUTH_DOMAIN",
+      projectId: "PASTE_YOUR_PROJECT_ID",
+      storageBucket: "PASTE_YOUR_STORAGE_BUCKET",
+      messagingSenderId: "PASTE_YOUR_MESSAGING_SENDER_ID",
+      appId: "PASTE_YOUR_APP_ID"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const db = getFirestore(app);
+    window.__firebase = { db, collection, addDoc, serverTimestamp };
+    window.dispatchEvent(new Event("firebase-ready"));
+
+    // POPUP LOGIC
+    const popup = document.getElementById('bookingPopup');
+    const btn = document.getElementById('bookBtnZ');
+    const closeBtn = document.querySelector('.closeBtn');
+    btn.onclick = () => popup.style.display = "block";
+    closeBtn.onclick = () => popup.style.display = "none";
+    window.onclick = (event) => { if (event.target == popup) popup.style.display = "none"; }
+
+    // POPUP FORM SUBMIT
+    document.getElementById('bookingFormPopup').addEventListener('submit', async function(e){
+      e.preventDefault();
+      const bookingData = {
+        name: document.getElementById('namePopup').value,
+        phone: document.getElementById('phonePopup').value,
+        email: document.getElementById('emailPopup').value,
+        service: document.getElementById('servicePopup').value,
+        date: document.getElementById('datePopup').value,
+        time: document.getElementById('timePopup').value,
+        address: document.getElementById('addressPopup').value,
+        source: "Booking Form Popup",
+        createdAt: serverTimestamp()
+      };
+      try {
+        await addDoc(collection(db, "bookings"), bookingData);
+        alert("Booking Received! We will call you soon. 💅");
+        popup.style.display = "none";
+        this.reset();
+      } catch (error) {
+        alert("Error! Please try again.");
+      }
+    });
+  </script>
+
+  <script src="script.js"></script>
+</body>
+</html>
